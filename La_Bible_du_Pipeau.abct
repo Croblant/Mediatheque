@@ -598,7 +598,7 @@ I:linebreak $
 K:G
 V:1 clef=
 V:1
- G |:^"Em" E>F GA |^"Em" B3 !breath!B |^"Am" c>e ^de |^"Em" B3 !breath!B |^"Am" c>B AF |^"C" G>F EG |^"B7" FE ^DB, |[1^"Em" E3 B, :|[2^"Em" E3 z ||$ %10
+ G |:^"Em" E>F GA |^"Em" B3 B!breath! |^"Am" c>e ^de |^"Em" B3 B!breath! |^"Am" c>B AF |^"C" G>F EG |^"B7" FE ^DB, |[1^"Em" E3 B, :|[2^"Em" E3 z ||$ %10
 |:^"Em" B>A GA |^"Em7/D" B>A GA |^"C" B>A Bc |^"Em/B" B>A Bc |^"A59" B>A GA |^"Em/G" B>A Bc |^"B7" B>A GF |[1^"Em" E3 B, :|[2^"Em" E2 z |] %19
 
 X:23
@@ -635,7 +635,7 @@ I:linebreak $
 K:G
 V:1 clef=
 V:1
-|:^"Em" E>G^"D" FD |^"Em" E3 !breath!F | G>A BA |^"D" F>A^"Bm" GF |^"Em" E>G^"D" FD |^"Em" E3 !breath!F | G>A BA |^"Bm" F2 F2 :|$ %8
+|:^"Em" E>G^"D" FD |^"Em" E3 F!breath! | G>A BA |^"D" F>A^"Bm" GF |^"Em" E>G^"D" FD |^"Em" E3 F!breath! | G>A BA |^"Bm" F2 F2 :|$ %8
 |:^"Em" B>A Bc | B>A GF | E>G FE |^"Bm" F2 B,2 |^"Em" B>A Bc | B>A GF |^"C" E>G^"D" FD |^"Em" E4 :| %16
 
 X:26
@@ -992,8 +992,8 @@ I:linebreak $
 K:C
 V:1 clef=
 V:1
- (ec eg) |{/e} !breath!g4 | (eA cd) |{/c} d4 | (ec eg) | (cA){/G} A2 | (dc Ac) |{/A} !breath!c4 | (ge ga) |{/g} !breath!a4 |$ %10
- e2 c2 |{/e} !breath!g4 | c(A e){/d}e | (cd){/c} d2 | (cA) cd |{/c} !breath!d4 | c(A e){/d}e | (cd){/c} d2 | (ec) Ac |{/B} c4 |] %20
+ (ec eg) |{/e} g4!breath! | (eA cd) |{/c} d4 | (ec eg) | (cA){/G} A2 | (dc Ac) |{/A} c4!breath! | (ge ga) |{/g} a4!breath! |$ %10
+ e2 c2 |{/e} g4!breath! | c(A e){/d}e | (cd){/c} d2 | (cA) cd |{/c} d4!breath! | c(A e){/d}e | (cd){/c} d2 | (ec) Ac |{/B} c4 |] %20
 
 X:43
 T:Chinois : Tante Wang répare la faïence / 王大娘钉缸
@@ -1146,7 +1146,7 @@ I:linebreak $
 K:G
 V:1 clef=
 V:1
- D |^"G" G>A Bc | d2 !breath!d d |^"D7" e>d BA |^"G" G2 !breath!D D | G>A Be |^"Em7" d>c BA |$ %7
+ D |^"G" G>A Bc | d2 d!breath! d |^"D7" e>d BA |^"G" G2 D!breath! D | G>A Be |^"Em7" d>c BA |$ %7
 w: 1.Nous|é- tions vingt ou|tren- te, bri-|gands dans u- ne|ban- de Tous|ha- bil- lés de|blanc A la mode|
 ^"A7" G>A BG |^"D" A2 z D |^"G" G>A Be | d>c BA |^"D7" B2 A2 |^"G" G4 |] %13
 w: des vous m'en- ten-|dez * Tous|ha- bil- lés de|blanc A la mode|des mar-|chands|
@@ -1884,13 +1884,13 @@ V:1 clef=
 V:1
 ^"Em" z E/F/G/A/G/F/ |^"B7" F2^"Em" E^"B7" z |^"Em" z E/F/G/A/G/E/ |^"Am7" G2^"B7" F z |$ %4
 w: * 1.~El- le s'ap- pe- lait Fran-|çoi- se *|* Mais on l'ap- pe- lait Fram-|boi- se *|
-^"B7" z F/G/^"Am"A/B/^"B7"c/A/ |^"Em" B/ z/ F/G/^"B7"B/A/G/F/ |^"Em" !breath!G B,/^D/E^"B7" z |$ %7
+^"B7" z F/G/^"Am"A/B/^"B7"c/A/ |^"Em" B/ z/ F/G/^"B7"B/A/G/F/ |^"Em" G!breath! B,/^D/E^"B7" z |$ %7
 w: * Une i- dée de l'ad- ju-|dant * qui~en a- vait très peu pour-|tant~: des i- dées *|
 ^"Em" z E/F/G/A/G/F/ |^"B7" F2^"Em" E^"B7" z |^"Em" z E/F/G/A/B/d/ |^"E7" d2^"Am" c z |$ %11
 w: * El- le nous ser- vait à|boi- re *|* Dans un bled du Maine- et-|Loi- re *|
-^"Am6" z c/c/^"B7"c/c/d/c/ |^"Em" !breath!B B/B/B/B/c/B/ |^"Am6" !breath!A A/A/^"B7"A/A/B/A/ |$ %14
+^"Am6" z c/c/^"B7"c/c/d/c/ |^"Em" B!breath! B/B/B/B/c/B/ |^"Am6" A!breath! A/A/^"B7"A/A/B/A/ |$ %14
 w: * Mais c'n'é- tais pas Ma- de-|lon, elle a- vait un au- tre|nom. Et puis d'a- bord pas ques-|
-^"Em" !breath!G G/G/G/G/^"Am6"A/G/ |^"B7" !breath!F B,/^C/^D/E/F/G/ |^"Em" E B,^C^"B7"^D |$ %17
+^"Em" G!breath! G/G/G/G/^"Am6"A/G/ |^"B7" F!breath! B,/^C/^D/E/F/G/ |^"Em" E B,^C^"B7"^D |$ %17
 w: tion. De lui pren- dre le men-|ton. D'ail- leurs elle é- tait d'An-|tibes! Quelle a- va-|
 ^"Em" E E/F/G F/E/ |^"Am6" E2^"B7" ^D^"Am6" z |^"B7" z/ B/B/c/B/A/G/F/ |^"Em" E2 z2 |] %21
 w: nie! A- va- nie et Fram-|boi- se *|* Sont les ma- mel- les du des-|tin! *|
@@ -2032,7 +2032,7 @@ I:linebreak $
 K:C
 V:1 clef=
 V:1
- z4 z E |^"C" G2 G G2 G/-G/ |^"Am" AA !breath!A3 A |^"C" GGG- GGG |$ %4
+ z4 z E |^"C" G2 G G2 G/-G/ |^"Am" AA A3!breath! A |^"C" GGG- GGG |$ %4
 w: * * I've|heard there was a _|se- cret chord That|Da- vid played _ and it|
 w: * * Your|faith was strong but you|nee- ded proof You|saw her ba- * * thing|
 [K:C]^"Am" A2 A A2 G |^"F" A2 A2 AA |^"G" A2 G G G2 |^"C" G G2- G3 |$ %8
@@ -2057,10 +2057,10 @@ I:linebreak $
 K:G
 V:1 clef=
 V:1
- z3 D |^"G" G2 d2 | B>A GG |^"D7" AA DD |^"G" G2 z B |^"D7" A>B cA |^"G" B>c !breath!d B |$ %7
+ z3 D |^"G" G2 d2 | B>A GG |^"D7" AA DD |^"G" G2 z B |^"D7" A>B cA |^"G" B>c d!breath! B |$ %7
 w: * De|Hans im|Schno- cke- loch het|al- les was er|will * Un|was er het dess|will er net Un|
 w: * Le|Hans de|Schno- cke- loch, tout|ce qu'il veut il|l'a * Mais|ce qu'il a il|n'en veut pas Et|
-^"D7" A>B cA |^"G" B>c !breath!!fermata!d D | G2 d2 | B>A GG |^"D7" AA DD |^"G" G4 |] %13
+^"D7" A>B cA |^"G" B>c !fermata!d!breath! D | G2 d2 | B>A GG |^"D7" AA DD |^"G" G4 |] %13
 w: was er will dess|het er nitt De|Hans im|Schno- cke- loch het|al- les was er|will|
 w: ce qu'il veut il|ne l'a pas Le|Hans de|Schno- cke- loch, tout|ce qu'il veut il|l'a|
 
@@ -3104,7 +3104,7 @@ I:linebreak $
 K:G
 V:1 clef=
 V:1
- E2 |^"Am" A4 A2 |^"G" B4 B2 |^"F" c6 |^"E7" B6 |^"F" A2 B2 c2 |^"Dm" A4 ^G2 |^"Am" A6- |^"Am" !breath!A4 E2 |^"Am" A4 A2 |^"G" B4 B2 |^"F" c6 |^"E7" B6 |^"F" A2 B2 c2 |^"Dm" A4 ^G2 |^"Am" A6- |^"Am" A6 ||$ %17
+ E2 |^"Am" A4 A2 |^"G" B4 B2 |^"F" c6 |^"E7" B6 |^"F" A2 B2 c2 |^"Dm" A4 ^G2 |^"Am" A6- |^"Am" A4!breath! E2 |^"Am" A4 A2 |^"G" B4 B2 |^"F" c6 |^"E7" B6 |^"F" A2 B2 c2 |^"Dm" A4 ^G2 |^"Am" A6- |^"Am" A6 ||$ %17
 ^"Am" A2 c2 d2 |^"Am" e4 e2 |^"F" e2 d2 c2 |^"E7" B4 c2 |^"Dm" d6 |^"E7" B6 |^"Am" A2 c2 d2 |^"Am" e4^"G" e2 |^"F" e6 |^"Dm" =f2 e2 d2 |^"E7" c4 B2 |^"Am" A6- | A4 |] %30
 
 X:119
@@ -3342,10 +3342,10 @@ w: 3.Ma mie|dit que c'est fo- lie _ _ d'al- ler|faire la guerre aux Francs * Mai
 ^"F" c>c cB c c2 c/c/ |^"Em" B>G GA^"Am" A2 ||$ %19
 w: drons des em- bus- ca- des Vient re-|join- dre notre ar- mée.|
 w: dit que c'est fo- lie _ d'être en-|chai- né plus long- temps.|
-"^Refrain" E/E/ |^"Am" A>A AA A>!breath!A Bc |^"G" B>B BA !breath!G2 AB |$ %22
+"^Refrain" E/E/ |^"Am" A>A AA A>A!breath! Bc |^"G" B>B BA G2!breath! AB |$ %22
 w: Là voi-|là la Blan- che Her- mine Vivent la|mouet- te et l'a- jonc. Là voi-|
 w: |||
-^"F" c>c cc c>!breath!c cc |^"Em" B>A GA^"Am" A4 |] %24
+^"F" c>c cc c>c!breath! cc |^"Em" B>A GA^"Am" A4 |] %24
 w: là la Blan- che Her- mine! Vi- vent|Fou- gères et Clis- son.|
 w: ||
 
@@ -3481,7 +3481,7 @@ w: ||||
  G/^"Dm" FE | D3/2 E/^"C"D C^"Dm"D3/2 D/D/D/D/E/ | FF^"C" D/D/D/C/^"Dm" D |$ %9
 w: C'est dans neuf|ans, j'en m'en i- rai La ju- ment de Mi-|chao a pas- sé dans le pré|
 w: * * 7/5/3/1|||
-|: D/D/D/D/D/ | D D D/E/F/D/^"C" !breath!C C F/F/F/F/ |^"Bb" G G^"C" D/D/D/C/^"Dm" D :|$ %12
+|: D/D/D/D/D/ | D D D/E/F/D/^"C" C!breath! C F/F/F/F/ |^"Bb" G G^"C" D/D/D/C/^"Dm" D :|$ %12
 w: |La ju- ment de Mi-|chao et son pe- tit pou- lain a pas- sé dans le|pré et man- gé tout le foin.|
 w: ||||
 |: D/ G F D/ | D/D/D/ G F^"C" E3/2 E/D/D/D/E/ |^"Bb" F F^"C" D/D/D/C/^"Dm" D!D.C.! :| %15
@@ -3816,7 +3816,7 @@ V:1
  B, |:[P:A]^"Em7" E2 F/G/^"Am7" A/G/G/F/^"B7" F/E/E/^D/^"Em7" E2 B, |^"Em7" E2 F/G/^"Am7" A/G/ G/F/^"B7" F/E/ E/^D/^"Em7" E2 F/G/ |$ %5
 ^"Am7" A2 B^"Cmaj7" G>F^"B7" F/E/E/^D/^"Em7" E2 F |^"B7" ^D2 E^"Am" =C>B, C/B,/ C/D/^"B" B,2 C/B,/ |^"Am7" A2 B/A/^"Cmaj7" G>F^"B7" F/E/E/^D/^"Em7" E2 B, :|$ %8
 [P:B]^"Em7" E2 F/G/^"Am7" A/G/G/F/^"B7" F/E/E/^D/^"Em7" E2 B, |^"Em7" E2 F/G/^"Am7" A/G/G/F/^"B7" F/E/E/^D/^"Em9" E2 F |^"Cmaj7" G2 G G2^"Cmaj7" G^"Cmaj7/G" F/A/^"Cmaj7" G2 G |$ %11
-^"Am9" B2 A B/A/ G/F/^"Am7" G/F/^"Bbdim" E/G/^"B7" F2 D |^"Cmaj7" E2 F G2^"Cmaj7" G^"Cmaj7/G" F/A/^"Cmaj7" G2 F/G/ |^"Am7" A2 B^"Cmaj7" G>F^"B7" F/E/E/^D/^"Em7" E2 F |$ %14
+^"Am9" B2 A B/A/ G/F/^"Am7" G/F/^"Bbdim" E/G/^"B7" F2 =D |^"Cmaj7" E2 F G2^"Cmaj7" G^"Cmaj7/G" F/A/^"Cmaj7" G2 F/G/ |^"Am7" A2 B^"Cmaj7" G>F^"B7" F/E/E/^D/^"Em7" E2 F |$ %14
 ^"B7" ^D2 E^"Am" =C>B, C/B,/ C/D/^"B" B,2 C/B,/ |^"Am7" A2 B/A/^"Cmaj7" G>F^"B7" F/E/E/^D/^"Em7" E2 |] %16
 V:2
 |:"^pizz." .E, z .B,, .E, z .B,, .B,, .E, z z |"^pizz." .E, z .B,, .E, z .B,, .B,, .E, z z :|$ %2
@@ -4055,21 +4055,21 @@ I:linebreak $
 K:G
 V:1 clef=
 V:1
- z6 B,2 |:^"Em" G2 G2 F2 F2 | E4 !breath!E2 E2 |^"D" D3 E F2 D2 |$ %4
+ z6 B,2 |:^"Em" G2 G2 F2 F2 | E4 E2!breath! E2 |^"D" D3 E F2 D2 |$ %4
 w: * E-|cou- tez cette his-|toi- re Que|l'on m'a ra- con-|
 w: * Quand|il vint au do-|mai- ne Y|avait un beau trou-|
 w: * Au|temps des trans- hu-|man- ces, Il|s'en al- lait heu-|
 w: * Il|re- sta au vil-|la- ge. Tout|le monde l'ai- mait|
 w: * Cet-|te vie ho- no-|ra- ble, Un|soir, s'est ter- mi-|
 w: ||||
-^"Em" E4- E2 B,2 | G2 G2 F2 F2 | E4 !breath!E2 E2 |^"D" D3 E F2 D2 |$ %8
+^"Em" E4- E2 B,2 | G2 G2 F2 F2 | E4 E2!breath! E2 |^"D" D3 E F2 D2 |$ %8
 w: tée * Du|fond de ma mé-|moi- re. Je|vais vous la chan-|
 w: peau * Les|éta- bles é- taient|plei- nes De|bre- bis et d'a-|
 w: reux * Re-|mon- tant la Du-|ran- ce Ho-|nnête et cou- ra-|
 w: bien, * Vai-|llant, mal- gré son|â- ge Et|mal- gré son cha-|
 w: née. * Dans|le fond d'une é-|ta- ble, Tout|seul il s'est cou-|
 w: ||||
-^"Em" E4- E2 E2 |^"G" B2 B2 B2 B2 |^"D" A4 !breath!A2 A2 |^"C" G3 G G2 G2 |^"D" F4- F2 B2 |$ %13
+^"Em" E4- E2 E2 |^"G" B2 B2 B2 B2 |^"D" A4 A2!breath! A2 |^"C" G3 G G2 G2 |^"D" F4- F2 B2 |$ %13
 w: ter * Elle|se passe en pro-|ven- ce Au|mi- lieu des mou-|tons, * Dans|
 w: gneaux. * Mar-|chant tou- jours en|tê- te Aux|pre- miè- res lu-|eurs, * Pour|
 w: geux * Mais|un jour de Mar-|seil- le Des|mes- sieurs sont ve-|nus. * La|
@@ -4326,7 +4326,7 @@ w: |||* 2.~Dans son quar- tier|_ _ du vieux Qué- bec|_ _ _ Quand _ les toits|
  D z C2 D2 ED- |^"Bm" D3 D/D/ D z2 ^F/F/ | ^F z z D/D/ D z z2 |^"Bm" z2 =B,2 ^C2 DC- | C z =B,2 ^C2 DC- |$ %10
 w: _ _ d'a- voir l'ac- cent.|_ _ _ _||* Et l'an deux mille|_ _ voi- sine a- vec|
 w: _ _ re- de- viennent verts|||* Quand les en- fants|_ _ ont les pieds secs|
- C z z =B, ^C2 DC- | C z =B,2 ^C2 DC- |^"Bbm" C3 x x4 |^"F7" [CE]4 !breath![CF]2 B,C ||^"Bbm" _D2 E2 B,2 CD- |$ %15
+ C z z =B, ^C2 DC- | C z =B,2 ^C2 DC- |^"Bbm" C3 x x4 |^"F7" [CE]4 [CF]2!breath! B,C ||^"Bbm" _D2 E2 B,2 CD- |$ %15
 w: _ _ _ Les mai- sons gri-|* * ses du vieux temps||* * Mais l'hi-|ver vient d'é- cla- ter|
 w: _ _ _ On tourne le dos|_ _ à _ l'hi- ver||* * C'est la|fê- te du prin- temps|
  D2 z E B,2 C_D- | D2 E2 B,2 C_D- | D2 z2 z2 B,C | _D2 E2 B,2 CD- | D2 E2 F2 _GF- |^"Bbm" F6 z2 |$ %21
@@ -4335,7 +4335,7 @@ w: _ _ Le grand re- tour|_ du Saint- Lau- rent|_ _ _ On di-|rait que les gens so
  z6 EF |^"Eb" _G2 A2 E2 FG- | G2 z A E2 F_G- | G2 A2 E2 F_G- | G2 z2 z2 EF | _G2 A2 E2 FG- |$ %27
 w: * Quand les|jours res- semblent aux nuits|_ _ sans é- clair- cie|_ à es pé rer|* * * Qui peut|croi- re que l'é- té|
 w: * Mais~E- mi-|lie n'est plus à moi|_ _ J'ai froid pour la|_ pre- miè- re fois|* * * Je n'ai|plus ni sa cha- leur|
-[Q:1/4=100] G2 A2 B2 =B2 |^"Bb7" !breath!_B8 ||^"Eb"[Q:1/4=140] E8- | E4- EEFE |^"Ddim" D8- | D4- D z ED |^"Cm" C8- | C z C2 D2 E2 |^"Eb" [EG]8 |^"Ddim" [DF]6 z2 |$ %37
+[Q:1/4=100] G2 A2 B2 =B2 |^"Bb7" _B8!breath! ||^"Eb"[Q:1/4=140] E8- | E4- EEFE |^"Ddim" D8- | D4- D z ED |^"Cm" C8- | C z C2 D2 E2 |^"Eb" [EG]8 |^"Ddim" [DF]6 z2 |$ %37
 w: _ nous re- vien-|dra~?|Ooo-|oo- * o- o- o-|Ooo-|oo- * * o- o-|Ooo-|oo- * o- o- o-|Ooo-|oo- *|
 w: _ ni sa lu-|mière.|||||||||
 ^"Eb" [EG]8- | [EG]6 [FA][EG] |^"Ddim" [DF]8- | [DF]4- [DF] z [EG][DF] |^"Cm" [CE]8- | [CE] z [CE]2 [DF]2 [EG]2 |^"Eb" ([EG]8 |^"Ddim" [DF]6) z2 ||$ %45
@@ -4933,13 +4933,13 @@ w: * 2.~Quand je se- rai|||
 w: * 3.~A- * vec mes|||
 w: * 4.~Sur mon che- val|||
 w: * 5.~Au- * tour du|||
-^"Gm" B>A^"C" Gc^"F" A>F^"Gm" GE |^"Dm" F>D^"A7" E^C^"Dm" !breath!D D FA |$ %5
+^"Gm" B>A^"C" Gc^"F" A>F^"Gm" GE |^"Dm" F>D^"A7" E^C^"Dm" D!breath! D FA |$ %5
 w: ment sur le che- min Na- ga- wi-|ka Na- ga- wi- ka Chan- tait gaie-|
 w: arc et un car- quois * * *|* * * * * J'au- rai un|
 w: rai le grand bi- son * * *|* * * * * Je chas- se-|
 w: vi- te que le vent * * *|* * * * * J'i- rai plus|
 w: rai tou- te la nuit * * *|* * * * * Je dan- se-|
-^"Gm" B>A^"C" Gc^"F" !breath!A3/2 F/^"Gm" GE |^"Dm" F>D^"A7" E^C^"Dm" D z z2 |] %7
+^"Gm" B>A^"C" Gc^"F" A3/2!breath! F/^"Gm" GE |^"Dm" F>D^"A7" E^C^"Dm" D z z2 |] %7
 w: ment sur le che- min Na- ga- wi-|ka Na- ga- wi- ka. * *|
 w: arc et un car- quois * * *||
 w: rai le grand bi- son * * *||
@@ -5002,7 +5002,7 @@ w: * E con-|ti- nuo~a vo- la- re fe-|lu- ce più in~al- to del|so- le ed~an- co-
  A6 AB |^"D7" (3c2 A2 B2 (3c2 A2 B2 | (3c2 A2 B2 (3c2 B2 A2 |^"Gm" B8- |$ %38
 w: su men- tre~il|mon- do pian pia- no spa-|ri- va lon- ta- no lag-|gio|
 w: su men- tre~il|mon- do pian pia- no scom-|pa- re ne- gli occhi tuoi|blu|
- B4 z2 GA |^"Eb" (3B2 ^F2 _A2 (3B2 F2 A2 |^"Ebm7" (3B2 ^F2 _A2^"Ab" (3B2 A2 F2 |^"Bb" =F8- |^"F7" F2 !breath!z2!D.C.! |] %43
+ B4 z2 GA |^"Eb" (3B2 ^F2 _A2 (3B2 F2 A2 |^"Ebm7" (3B2 ^F2 _A2^"Ab" (3B2 A2 F2 |^"Bb" =F8- |^"F7" F2 z2!breath!!D.C.! |] %43
 w: * * U- na|mu- si- ca dol- ce suo-|na- va sol- tan- to per|me||
 w: * * La tua|vo- ce~è~u- na mu- si- ca|dol- ce che suo- na per|me||
 
@@ -5432,9 +5432,9 @@ w: |1.Ma|chère ma- man, je|vous é- cris Que|nous sommes en- trés|dans Pa- ris
 w: |Que|je sommes dé- jà|ca- po- ral Et|qu'j'se- rons bien- tôt|gé- né- ral|
 [K:Eb]^"Fm""^Pont" f3 g f2 e2 |^"Ab" c4 f4 |^"Eb" e3 f e2 d2 | c2 d2 e2 g2 |^"Fm" f3 g f2 e2 |^"Ab" c4 f4 |$ %16
 w: ||||||
-^"Eb" e3 f e2 d2 | !breath!c3 f f2 f2 |^"Cm" g3 g e2 g2 |^"Fm" f3 f f2 f2 |^"Eb" e3 e c2 e2 |$ %21
+^"Eb" e3 f e2 d2 | c3!breath! f f2 f2 |^"Cm" g3 g e2 g2 |^"Fm" f3 f f2 f2 |^"Eb" e3 e c2 e2 |$ %21
 w: |||||
-^"Fm" !breath!f3 f f2 f2 |^"Cm" g3 g e2 g2 |^"Fm" f3 f f2 f2 |^"Eb" e3 e c2 e2 |^"Fm" f8 |] %26
+^"Fm" f3!breath! f f2 f2 |^"Cm" g3 g e2 g2 |^"Fm" f3 f f2 f2 |^"Eb" e3 e c2 e2 |^"Fm" f8 |] %26
 w: |||||
 
 X:198
@@ -6008,7 +6008,7 @@ I:linebreak $
 K:Eb
 V:1 clef=
 V:1
-^"Cm" G6 | E4 D2 | C6- | C2 C2 D2 | E2 C2 E2 | G4 A2 |^"G" G6 | !breath!F6 | F6 | D4 C2 | =B,6- | B,2 G,2 =B,2 |^"G" D2 =B,2 D2 | F2 G2 A2 |^"Cm" ^F6 | !breath!G6 |$ %16
+^"Cm" G6 | E4 D2 | C6- | C2 C2 D2 | E2 C2 E2 | G4 A2 |^"G" G6 | F6!breath! | F6 | D4 C2 | =B,6- | B,2 G,2 =B,2 |^"G" D2 =B,2 D2 | F2 G2 A2 |^"Cm" ^F6 | G6!breath! |$ %16
  e6 | d4 c2 |^"Fm" B4 A2 | F6 |^"Bb" d6 | c4 B2 |^"Eb" B6 |: z2 E2 F2 |^"Cm" G2 GF GA |^"Fm" F2 FE FG |^"Cm" E2 z2 G2 :|$ %27
  z2 c2 d2 | e2 ed ef |^"G" d2 dc de |^"Cm" c6- | c2 z4 |] %32
 
@@ -6446,13 +6446,13 @@ I:linebreak $
 K:Eb
 V:1 clef=
 V:1
-"^Couplets" [B,G]2 |^"Cm" C2 CC C2 E2 | G2 G2 !breath!G2 G-G |^"Fm" A2 FF F2 AA |^"Cm" [Ac]c G2 !breath!G2 G2 |$ %5
+"^Couplets" [B,G]2 |^"Cm" C2 CC C2 E2 | G2 G2 G2!breath! G-G |^"Fm" A2 FF F2 AA |^"Cm" [Ac]c G2 G2!breath! G2 |$ %5
 w: 1.~There|once was a ship that|put to sea, and the|name of the ship was the|Bil- ly of Tea, the|
- C2 C2 C2 E2 | G2 G2 !breath!G2 G2 |^"G7" G2 F2 EE D2 |^"Cm" C4 [CG]2 z2 ||$ %9
+ C2 C2 C2 E2 | G2 G2 G2!breath! G2 |^"G7" G2 F2 EE D2 |^"Cm" C4 [CG]2 z2 ||$ %9
 w: winds blew up, her|bow dipped down, oh|blow, my bul- ly boys,|blow (Huh!) *|
 ^"Ab""^Refrain" c4 c3 A |^"Eb" BB G2 G3 G |^"Fm" A2 F2 FF A2 |^"Cm" c2 G2 G2 z2 |$ %13
 w: R/~Soon may the|Wel- ler- man come to|bring us su- gar and|tea and rum. *|
-^"Ab" c4 c2 AA |^"Eb" B[GB] G2 !breath!G2 G2 |^"G7" G2 F2 E2 D2 |^"Cm" C4 z2 |] %17
+^"Ab" c4 c2 AA |^"Eb" B[GB] G2 G2!breath! G2 |^"G7" G2 F2 E2 D2 |^"Cm" C4 z2 |] %17
 w: One day, when the|ton- guing is done, we'll|take our leave and|go. *|
 
 X:237
